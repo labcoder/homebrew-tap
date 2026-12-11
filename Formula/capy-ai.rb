@@ -7,21 +7,21 @@ class CapyAi < Formula
   on_macos do
     on_arm do
       url "https://github.com/labcoder/capy-ai/releases/download/v#{version}/capy-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "df9843a54bf6748bb2f69627ab91cb024a55b4a3a6b1f9d324c7da764e8e955f"
+      sha256 "07380e5800e50bdf341feb34c8f657163b62f5bd8eaff11f8347c0a23d76eaab"
     end
     on_intel do
       url "https://github.com/labcoder/capy-ai/releases/download/v#{version}/capy-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "2758cabf5b559338163bf333f2750cc3df279af50bdc6085f573f17178d57318"
+      sha256 "7de5199d03f896a30b6f3bb4bb4d3b19ae22faa8a08db11b2c8a16c2a7279cb2"
     end
   end
   on_linux do
     on_arm do
       url "https://github.com/labcoder/capy-ai/releases/download/v#{version}/capy-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "dc695f605ca0fe8a9699b78ec697b938108fda840e310dc907e6cdb251e094a9"
+      sha256 "f55967f28611168162d2ec4083b138d818d382e4a1b66b312dbbe1719074d3da"
     end
     on_intel do
       url "https://github.com/labcoder/capy-ai/releases/download/v#{version}/capy-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "1eb7386f4fcb8cca2758cd7d4ae70dd5273aaed510b1c1fbf9f3b6167f8e04cf"
+      sha256 "114152f6205eb257d4fb4e4e310091149cb8cf47accabc5e09af07aa2c38cac4"
     end
   end
 
